@@ -1,0 +1,1 @@
+WRM PRO v14.63.4 · generated from the [in-app help](https://github.com/vedranius/web-browser-RDM-public/tree/main/remote-manager/help) on every release · screenshots use invented demo data · [Repository](https://github.com/vedranius/web-browser-RDM-public) · [Issues](https://github.com/vedranius/web-browser-RDM-public/issues)
